@@ -17,7 +17,7 @@ const Login = () => {
 
     setLoading(true);
     try {
-      const res = await axios.post("https://crm-be-pmhu.vercel.app/", {
+      const res = await axios.post("https://crm-be-pmhu.vercel.app/api/auth/login", {
         username,
         password,
       });
